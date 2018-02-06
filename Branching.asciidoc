@@ -1,0 +1,8 @@
+A branch is a copy of the master code. Its a separate entity from other changes and used to focus on a specific task. Branching is useful when you want to work on improving a project but need to test it or have time constraints. Always use branches instead of editing the master code directly to avoid later complications and maintain a working reference point for other collaborators.
+
+*Uploading*
+If you wish to upload your progress from your local repository *(C Drive)* to the remote repository *(Github)* you must commit all the changes.To do this, go to team explorer -> hit the home button *(house)* -> and then changes, or click the pencil icon on the bottom right next to the repository name. Next you need to add a message describing what the changes were for and the hit the commit button.
+
+_Tip_: All changes must be resolved before the commit will work. If you are having issues with the database you can simply right click on both files and click undo changes if no changes were actually made.
+
+Afterward, you must push the commits to the remote repository. You can either click the sync link on the new notification message in the changes menu or go back to home -> sync. All changes made to branch that needs to be updated is listed under outgoing commits. Finally hit push to update the remote repository. _This will only update the current branch._
