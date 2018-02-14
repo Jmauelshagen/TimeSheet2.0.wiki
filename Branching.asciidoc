@@ -1,7 +1,7 @@
 A branch is a copy of the master code. Its a separate entity from other changes and used to focus on a specific task. Branching is useful when you want to work on improving a project but need to test it or have time constraints. Always use branches instead of editing the master code directly to avoid later complications and maintain a working reference point for other collaborators.
 
 # Creating a branch
-First make sure you are connected to the online repository. You can click the plug icon at the top of the team solutions window or Team -> Manage Connections to select the TimeSheet2.0 Github repository. To make a branch go to the team explorer, hit the home button *(house)*, and then branches button.
+First make sure you are connected to the online repository. You can click the plug icon at the top of the team solutions window or Team -> Manage Connections to select the TimeSheet2.0 Github repository. To make a branch go to the team explorer, hit the home button *(house)*, and then branches button. Next hit New Branch at the top, enter a name for the branch, and make sure master is selected to clone from. Hit the create branch button and you are done.
 
 # Uploading
 If you wish to upload your progress from your local repository *(C Drive)* to the remote repository *(Github)* you must commit all the changes.To do this, go to team explorer -> hit the home button *(house)* -> and then changes, or click the pencil icon on the bottom right next to the repository name. Next you need to add a message describing what the changes were for and the hit the commit button.
